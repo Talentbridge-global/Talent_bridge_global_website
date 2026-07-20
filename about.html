@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About Us | TalentBridge Global</title>
+<meta content="Learn how TalentBridge Global sources, vets, and places remote talent for employers worldwide." name="description"/>
+<link href="favicon.svg" rel="icon" type="image/svg+xml"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&amp;family=Manrope:wght@400;500&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind Config Verbatim -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-tint": "#80d5cb",
+                    "on-primary-container": "#a3faef",
+                    "secondary": "#e9c349",
+                    "surface-bright": "#323949",
+                    "on-background": "#dce2f6",
+                    "inverse-on-surface": "#2a3040",
+                    "surface-container-highest": "#2e3544",
+                    "outline-variant": "#3e4947",
+                    "primary-container": "#0f766e",
+                    "tertiary-fixed": "#ffdbce",
+                    "tertiary-container": "#9c573a",
+                    "primary": "#80d5cb",
+                    "on-secondary-fixed": "#241a00",
+                    "surface-container-high": "#232a39",
+                    "secondary-fixed": "#ffe088",
+                    "background": "#0c1321",
+                    "on-tertiary-container": "#ffe5db",
+                    "tertiary-fixed-dim": "#ffb598",
+                    "inverse-primary": "#006a63",
+                    "primary-fixed-dim": "#80d5cb",
+                    "on-surface": "#dce2f6",
+                    "on-secondary": "#3c2f00",
+                    "inverse-surface": "#dce2f6",
+                    "outline": "#889391",
+                    "tertiary": "#ffb598",
+                    "on-tertiary-fixed": "#370e00",
+                    "surface-variant": "#2e3544",
+                    "error": "#ffb4ab",
+                    "surface-dim": "#0c1321",
+                    "on-primary-fixed-variant": "#00504a",
+                    "surface": "#0c1321",
+                    "on-surface-variant": "#bdc9c6",
+                    "on-error-container": "#ffdad6",
+                    "surface-container-low": "#151b2a",
+                    "on-error": "#690005",
+                    "surface-container": "#19202e",
+                    "primary-fixed": "#9cf2e8",
+                    "on-primary-fixed": "#00201d",
+                    "on-secondary-container": "#342800",
+                    "surface-container-lowest": "#070e1c",
+                    "on-tertiary": "#552007",
+                    "on-primary": "#003733",
+                    "error-container": "#93000a",
+                    "secondary-fixed-dim": "#e9c349",
+                    "on-tertiary-fixed-variant": "#72361b",
+                    "secondary-container": "#af8d11",
+                    "on-secondary-fixed-variant": "#574500"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-desktop": "64px",
+                    "stack-md": "24px",
+                    "stack-lg": "48px",
+                    "gutter": "32px",
+                    "container-max": "1440px",
+                    "margin-mobile": "24px",
+                    "stack-sm": "12px",
+                    "base": "8px",
+                    "section-gap": "120px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Playfair Display"],
+                    "headline-lg": ["Playfair Display"],
+                    "body-md": ["Manrope"],
+                    "display-lg": ["Playfair Display"],
+                    "body-lg": ["Manrope"],
+                    "display-xl": ["Playfair Display"],
+                    "label-sm": ["JetBrains Mono"],
+                    "label-md": ["JetBrains Mono"]
+            },
+            "fontSize": {
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "500"}],
+                    "headline-lg": ["40px", {"lineHeight": "48px", "fontWeight": "500"}],
+                    "body-md": ["16px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "display-lg": ["56px", {"lineHeight": "68px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "32px", "fontWeight": "400"}],
+                    "display-xl": ["72px", {"lineHeight": "84px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "500"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #0c1321;
+            color: #dce2f6;
+            scroll-behavior: smooth;
+        }
+        .glass-panel {
+            background: rgba(21, 27, 42, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(233, 195, 73, 0.1);
+        }
+        .gold-border {
+            border: 1px solid #e9c349;
+        }
+        .gold-text-gradient {
+            background: linear-gradient(135deg, #e9c349 0%, #af8d11 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .section-padding {
+            padding-top: 120px;
+            padding-bottom: 120px;
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #0c1321; }
+        ::-webkit-scrollbar-thumb { background: #3e4947; border-radius: 3px; }
+        ::-webkit-scrollbar-thumb:hover { background: #e9c349; }
+    </style>
+</head>
+<body class="antialiased">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant/20 shadow-xl">
+<div class="max-w-container-max mx-auto px-margin-desktop flex justify-between items-center h-20">
+<div class="font-display-lg text-headline-md font-bold text-on-surface">TalentBridge Global</div>
+<nav class="hidden md:flex space-x-gutter items-center">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors" href="index.html">Home</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors" href="for-employers.html">For Employers</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors" href="for-candidates.html">For Candidates</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors" href="pricing.html">Pricing</a>
+<a class="font-body-md text-body-md text-secondary border-b-2 border-secondary pb-1" href="about.html">About Us</a>
+</nav>
+<div class="flex items-center space-x-6">
+<a class="px-6 py-2 bg-secondary text-on-secondary-fixed font-body-md font-bold hover:brightness-110 active:scale-95 transition-all" href="for-employers.html">Find Talent</a>
+<button aria-label="Open menu" class="md:hidden text-on-surface" id="mobile-menu-btn">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+<div class="hidden flex-col bg-surface border-t border-outline-variant/20 px-margin-mobile py-6 gap-4" id="mobile-menu">
+<a class="font-body-md text-body-md text-on-surface-variant" href="index.html">Home</a>
+<a class="font-body-md text-body-md text-on-surface-variant" href="for-employers.html">For Employers</a>
+<a class="font-body-md text-body-md text-on-surface-variant" href="for-candidates.html">For Candidates</a>
+<a class="font-body-md text-body-md text-on-surface-variant" href="pricing.html">Pricing</a>
+<a class="font-body-md text-body-md text-secondary" href="about.html">About Us</a>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative h-screen flex items-center overflow-hidden">
+
+<div class="max-w-container-max mx-auto px-margin-desktop relative z-10 w-full">
+<div class="max-w-4xl">
+<span class="font-label-md text-label-md text-secondary uppercase tracking-[0.2em] mb-stack-sm block">Established Excellence</span>
+<h1 class="font-display-xl text-display-xl text-on-surface mb-stack-md leading-tight">
+                        The Bridge Between <br/>
+<span class="gold-text-gradient italic">Ambition</span> and <span class="gold-text-gradient">Excellence</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mb-stack-lg">
+                        TalentBridge Global redefines executive search by connecting visionary organizations with the world's most elite strategic leaders. We don't just fill roles; we architect futures.
+                    </p>
+<div class="flex space-x-gutter">
+<a class="px-8 py-4 bg-secondary text-on-secondary-fixed font-bold text-lg hover:brightness-110 transition-all flex items-center gap-2" href="for-employers.html">
+                            Our Method
+                            <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Decorative Gold Accents -->
+<div class="absolute bottom-0 right-0 w-1/3 h-1px bg-gradient-to-r from-transparent to-secondary/30"></div>
+<div class="absolute top-1/4 right-margin-desktop w-px h-64 bg-gradient-to-b from-secondary/50 to-transparent"></div>
+</section>
+<!-- Our Mission Section -->
+<section class="section-padding bg-surface-container-lowest">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-section-gap items-center">
+<div>
+<div class="w-16 h-1 bg-secondary mb-stack-md"></div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-stack-md">Curating the Top 1%</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-stack-md">
+                            At TalentBridge Global, our mission is built upon a foundation of absolute rigor. We understand that in the high-stakes world of global finance and technology, average is not an option. Our proprietary sourcing methodology spans continents and industries to identify individuals who possess not only the technical mastery required but the cultural intelligence and leadership character to drive meaningful change.
+                        </p>
+<p class="font-body-md text-body-md text-outline">
+                            Every candidate undergoes a multi-phase screening process that includes behavioral psychometrics, deep-channel referencing, and strategic alignment mapping. We deliver more than just a resume; we deliver a partnership that ensures long-term organizational success.
+                        </p>
+</div>
+<div class="relative group">
+<div class="absolute -inset-4 border border-secondary/20 scale-95 group-hover:scale-100 transition-transform duration-700"></div>
+<div class="h-[600px] bg-surface-container-high relative overflow-hidden" data-alt="A sophisticated, high-contrast photograph of a modern executive meeting space in a skyscraper. The lighting is low and atmospheric, with subtle golden reflections on glass surfaces. The style is minimalist and luxury dark-themed, using deep blues and warm metallic tones to convey authority, security, and elite performance." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAhNn-2EJh8YObCkWzvUqS_rfAwKAYjtYHWL4q_NYfnZnMUYN98i0waUIjjwlmRwb0zXPkN6XQl_xeeWEBeKnLx7pvfh5WE4Nq9EKdUfnRXZ5DT-AuI7w2GCTbwHCFpQVlqlSd4ze_Fxdz1ELnMN_8GG1Air99EL-B-RiQsVCKkeuLKe86MWKbMi3zfxJVdYADkVcT7PPJvSlJTO94YUfLIdawuWH9N7M8R3EBDg1XW97_8hOHLJSp7Hw')">
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Core Values Section (Bento Grid Style) -->
+<section class="section-padding">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="text-center mb-section-gap">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">The Pillars of Bridge Global</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-stack-sm">Guided by a commitment to perfection in every placement.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Integrity -->
+<div class="glass-panel gold-border p-stack-lg transition-all duration-300 hover:-translate-y-2">
+<span class="material-symbols-outlined text-secondary text-4xl mb-stack-md">verified_user</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-stack-sm">Integrity</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Our word is our bond. We operate with radical transparency and ethical clarity in every engagement.</p>
+</div>
+<!-- Precision -->
+<div class="glass-panel gold-border p-stack-lg transition-all duration-300 hover:-translate-y-2 mt-8 lg:mt-0">
+<span class="material-symbols-outlined text-secondary text-4xl mb-stack-md">target</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-stack-sm">Precision</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">We don't cast wide nets; we find the exact needle. Accurate matching is the core of our success.</p>
+</div>
+<!-- Speed -->
+<div class="glass-panel gold-border p-stack-lg transition-all duration-300 hover:-translate-y-2">
+<span class="material-symbols-outlined text-secondary text-4xl mb-stack-md">bolt</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-stack-sm">Speed</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Momentum is luxury. We deliver results with a velocity that matches the pace of global markets.</p>
+</div>
+<!-- Partnership -->
+<div class="glass-panel gold-border p-stack-lg transition-all duration-300 hover:-translate-y-2 mt-8 lg:mt-0">
+<span class="material-symbols-outlined text-secondary text-4xl mb-stack-md">handshake</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-stack-sm">Partnership</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">We are an extension of your brand. Your triumphs are the only metrics that matter to us.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- How We Work Section -->
+<section class="section-padding bg-surface-container-low">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="flex flex-col md:flex-row justify-between items-end mb-section-gap">
+<div class="max-w-2xl">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">How We Work</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-stack-sm">TalentBridge Global is a lean, hands-on agency — every client works directly with the team that sourced their shortlist, not a rotating account manager.</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+<div class="glass-panel gold-border p-stack-lg">
+<span class="material-symbols-outlined text-secondary text-4xl mb-stack-md">search</span>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-stack-sm">Sourcing</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">We source from our own growing candidate network and active outreach, not mass job-board scraping.</p>
+</div>
+<div class="glass-panel gold-border p-stack-lg">
+<span class="material-symbols-outlined text-secondary text-4xl mb-stack-md">fact_check</span>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-stack-sm">Vetting</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Every candidate we present has been personally screened for skills, communication, and reliability.</p>
+</div>
+<div class="glass-panel gold-border p-stack-lg">
+<span class="material-symbols-outlined text-secondary text-4xl mb-stack-md">handshake</span>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-stack-sm">Support</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">We stay involved after placement, checking in during onboarding to make sure it's working for both sides.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Remote-First Section -->
+<section class="section-padding overflow-hidden relative">
+<div class="max-w-container-max mx-auto px-margin-desktop flex flex-col items-center">
+<div class="text-center mb-stack-lg z-10">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Remote-First, By Design</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl mx-auto">We're built to work across time zones from day one — no physical office required to match great talent with great teams.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter w-full z-10">
+<div class="text-center p-stack-md glass-panel">
+<span class="material-symbols-outlined text-secondary text-4xl mb-2">schedule</span>
+<p class="font-label-md text-label-md text-on-surface">Flexible across time zones</p>
+</div>
+<div class="text-center p-stack-md glass-panel">
+<span class="material-symbols-outlined text-secondary text-4xl mb-2">chat</span>
+<p class="font-label-md text-label-md text-on-surface">Direct communication, no middlemen</p>
+</div>
+<div class="text-center p-stack-md glass-panel">
+<span class="material-symbols-outlined text-secondary text-4xl mb-2">verified</span>
+<p class="font-label-md text-label-md text-on-surface">Every placement personally reviewed</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Call to Action Section -->
+<section class="section-padding bg-background relative overflow-hidden">
+<div class="absolute inset-0 bg-secondary/5"></div>
+<div class="max-w-container-max mx-auto px-margin-desktop text-center relative z-10">
+<div class="max-w-3xl mx-auto">
+<h2 class="font-display-lg text-display-lg text-on-surface mb-stack-md">Ready to Elevate Your Leadership?</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-stack-lg">
+                        We invite discerning organizations to experience the TalentBridge Global difference. Let us identify the catalyst for your next era of growth.
+                    </p>
+<a class="inline-block px-12 py-5 bg-secondary text-on-secondary-fixed font-bold text-xl hover:scale-105 transition-transform duration-300" href="for-employers.html">
+                        Partner with the Best
+                    </a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full pt-stack-lg pb-stack-md bg-surface-container-lowest border-t border-outline-variant/30">
+<div class="max-w-container-max mx-auto px-margin-desktop grid grid-cols-1 md:grid-cols-4 gap-gutter">
+<div class="col-span-1 md:col-span-1">
+<div class="font-display-lg text-headline-md font-bold text-secondary mb-6">TalentBridge Global</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4 max-w-xs">Connecting vetted remote talent with global staffing partners.</p>
+</div>
+<div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-6">Contact</h4>
+<ul class="space-y-3">
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary hover:translate-x-1 transition-all inline-block" href="mailto:r3motely@yandex.com">r3motely@yandex.com</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary hover:translate-x-1 transition-all inline-block" href="tel:+18583336479">+1 858-333-6479</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-6">Company</h4>
+<ul class="space-y-3">
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary hover:translate-x-1 transition-all inline-block" href="for-employers.html">For Employers</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary hover:translate-x-1 transition-all inline-block" href="for-candidates.html">For Candidates</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary hover:translate-x-1 transition-all inline-block" href="pricing.html">Pricing</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-6">Legal</h4>
+<ul class="space-y-3">
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary hover:translate-x-1 transition-all inline-block" href="terms.html">Terms of Service</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary hover:translate-x-1 transition-all inline-block" href="privacy.html">Privacy Policy</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-margin-desktop mt-stack-lg pt-stack-md border-t border-outline-variant/10 text-center">
+<p class="font-body-md text-body-md text-on-surface-variant opacity-60">© 2026 TalentBridge Global. Excellence in Executive Search.</p>
+</div>
+</footer>
+<script>
+        // Mobile menu toggle
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (menuBtn && mobileMenu) {
+            menuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+                mobileMenu.classList.toggle('flex');
+            });
+        }
+
+        // Micro-interaction for button hover effects
+        document.querySelectorAll('button').forEach(button => {
+            button.addEventListener('mousedown', () => {
+                button.classList.add('scale-95');
+            });
+            button.addEventListener('mouseup', () => {
+                button.classList.remove('scale-95');
+            });
+            button.addEventListener('mouseleave', () => {
+                button.classList.remove('scale-95');
+            });
+        });
+
+        // Simple scroll reveal effect for sections
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+            observer.observe(section);
+        });
+    </script>
+</body></html>

@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pricing &amp; FAQ | TalentBridge Global</title>
+<meta content="TalentBridge Global pricing tiers for employers, plus answers to common hiring questions." name="description"/>
+<link href="favicon.svg" rel="icon" type="image/svg+xml"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface-variant": "#bdc9c6",
+                    "on-error-container": "#ffdad6",
+                    "on-primary-fixed-variant": "#00504a",
+                    "surface": "#101415",
+                    "surface-dim": "#101415",
+                    "surface-variant": "#323537",
+                    "on-tertiary-fixed": "#370e00",
+                    "error": "#ffb4ab",
+                    "tertiary": "#ffb598",
+                    "outline": "#889391",
+                    "secondary-container": "#af8d11",
+                    "on-secondary-fixed-variant": "#574500",
+                    "secondary-fixed-dim": "#e9c349",
+                    "on-tertiary-fixed-variant": "#72361b",
+                    "on-primary": "#003733",
+                    "error-container": "#93000a",
+                    "on-primary-fixed": "#00201d",
+                    "primary-fixed": "#9cf2e8",
+                    "surface-container": "#1d2022",
+                    "on-tertiary": "#552007",
+                    "surface-container-lowest": "#0b0f10",
+                    "on-secondary-container": "#342800",
+                    "surface-container-low": "#191c1e",
+                    "on-error": "#690005",
+                    "primary-container": "#0f766e",
+                    "tertiary-fixed": "#ffdbce",
+                    "tertiary-container": "#9c573a",
+                    "outline-variant": "#3e4947",
+                    "surface-container-highest": "#323537",
+                    "inverse-on-surface": "#2d3133",
+                    "on-background": "#e0e3e5",
+                    "surface-bright": "#363a3b",
+                    "secondary": "#e9c349",
+                    "on-primary-container": "#a3faef",
+                    "surface-tint": "#80d5cb",
+                    "inverse-surface": "#e0e3e5",
+                    "on-surface": "#e0e3e5",
+                    "primary-fixed-dim": "#80d5cb",
+                    "on-secondary": "#3c2f00",
+                    "inverse-primary": "#006a63",
+                    "tertiary-fixed-dim": "#ffb598",
+                    "on-tertiary-container": "#ffe5db",
+                    "secondary-fixed": "#ffe088",
+                    "background": "#101415",
+                    "surface-container-high": "#272a2c",
+                    "on-secondary-fixed": "#241a00",
+                    "primary": "#80d5cb"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "stack-lg": "32px",
+                    "container-padding-desktop": "40px",
+                    "stack-md": "16px",
+                    "base": "8px",
+                    "container-padding-mobile": "20px",
+                    "stack-sm": "8px"
+            },
+            "fontFamily": {
+                    "body-sm": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "headline-lg-mobile": ["Inter"],
+                    "title-md": ["Inter"],
+                    "label-caps": ["Inter"],
+                    "display-lg": ["Inter"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "title-md": ["20px", {"lineHeight": "1.5", "fontWeight": "500"}],
+                    "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-lg": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(29, 32, 34, 0.6);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .glass-card:hover {
+            border-color: rgba(128, 213, 203, 0.3);
+            box-shadow: 0 0 20px rgba(15, 118, 110, 0.15);
+        }
+        .premium-border {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.15) 0%, rgba(255, 255, 255, 0.05) 100%);
+        }
+        .faq-accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out, padding 0.3s ease;
+        }
+        .faq-accordion-item.active .faq-accordion-content {
+            max-height: 500px;
+            padding-top: 16px;
+        }
+        .faq-accordion-item.active .faq-icon {
+            transform: rotate(180deg);
+        }
+        body {
+            background-color: #0B1220; /* Brand anchor level 0 background */
+            color: #e0e3e5;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-lg">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface/80 backdrop-blur-lg border-b border-outline-variant/10 shadow-sm">
+<div class="flex items-center justify-between px-container-padding-mobile md:px-container-padding-desktop h-20 max-w-7xl mx-auto">
+<div class="flex items-center gap-base">
+<span class="material-symbols-outlined text-primary" data-icon="bridge">badge</span>
+<span class="text-title-md font-title-md font-bold tracking-tight text-primary dark:text-primary">TalentBridge Global</span>
+</div>
+<nav class="hidden md:flex gap-gutter items-center">
+<a class="text-label-caps font-label-caps text-on-surface-variant hover:bg-primary/10 transition-colors px-3 py-2 rounded" href="index.html">HOME</a>
+<a class="text-label-caps font-label-caps text-on-surface-variant hover:bg-primary/10 transition-colors px-3 py-2 rounded" href="for-employers.html">HIRE</a>
+<a class="text-label-caps font-label-caps text-primary font-bold transition-colors px-3 py-2 rounded" href="pricing.html">PRICING</a>
+<a class="text-label-caps font-label-caps text-on-surface-variant hover:bg-primary/10 transition-colors px-3 py-2 rounded" href="for-candidates.html">FOR TALENT</a>
+</nav>
+<div class="flex items-center gap-4">
+<a class="bg-primary-container text-on-primary-container text-label-caps font-label-caps px-6 py-2.5 rounded-lg active:scale-95 duration-200 hover:bg-primary/90 transition-all" href="https://tally.so/r/BzgYLQ" target="_blank">
+                Find Talent
+            </a>
+<button aria-label="Open menu" class="md:hidden material-symbols-outlined text-on-surface" id="mobile-menu-btn">menu</button>
+</div>
+</div>
+<div class="hidden flex-col bg-surface border-t border-outline-variant/20 px-container-padding-mobile py-6 gap-4" id="mobile-menu">
+<a class="text-on-surface-variant text-label-caps font-label-caps" href="index.html">Home</a>
+<a class="text-on-surface-variant text-label-caps font-label-caps" href="for-employers.html">For Employers</a>
+<a class="text-primary font-bold text-label-caps font-label-caps" href="pricing.html">Pricing</a>
+<a class="text-on-surface-variant text-label-caps font-label-caps" href="for-candidates.html">For Talent</a>
+<a class="text-on-surface-variant text-label-caps font-label-caps" href="about.html">About</a>
+</div>
+</header>
+<main class="pt-32 pb-stack-lg">
+<!-- Hero Section -->
+<section class="max-w-7xl mx-auto px-container-padding-mobile md:px-container-padding-desktop mb-stack-lg text-center">
+<h1 class="font-display-lg text-display-lg text-on-surface mb-stack-sm md:text-display-lg text-headline-lg-mobile">
+                Precision Recruitment, <span class="text-primary">Global Velocity</span>.
+            </h1>
+<p class="text-body-lg font-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                Choose the tier that fits your hiring needs. Every plan includes hand-vetted candidates matched to your role.
+            </p>
+</section>
+<!-- Pricing Tiers -->
+<section class="max-w-7xl mx-auto px-container-padding-mobile md:px-container-padding-desktop grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Starter -->
+<div class="glass-card p-stack-lg rounded-xl flex flex-col h-full">
+<div class="mb-stack-md">
+<span class="text-label-caps font-label-caps text-on-surface-variant uppercase tracking-widest">Starter</span>
+<h2 class="text-headline-lg font-headline-lg text-on-surface mt-2">Custom Quote</h2>
+</div>
+<ul class="flex-grow space-y-4 mb-stack-lg">
+<li class="flex items-center gap-3 text-body-sm font-body-sm">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle">check_circle</span>
+                        Vetted Engineering Network
+                    </li>
+<li class="flex items-center gap-3 text-body-sm font-body-sm">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle">check_circle</span>
+                        Fast Candidate Delivery
+                    </li>
+<li class="flex items-center gap-3 text-body-sm font-body-sm text-on-surface-variant/60">
+<span class="material-symbols-outlined text-outline-variant text-lg" data-icon="block">block</span>
+                        Executive Search
+                    </li>
+<li class="flex items-center gap-3 text-body-sm font-body-sm text-on-surface-variant/60">
+<span class="material-symbols-outlined text-outline-variant text-lg" data-icon="block">block</span>
+                        Dedicated Account Lead
+                    </li>
+</ul>
+<a class="w-full block text-center border border-primary/40 text-primary py-3 rounded-lg text-label-caps font-label-caps hover:bg-primary/10 transition-colors uppercase" href="https://tally.so/r/BzgYLQ" target="_blank">Request Quote</a>
+</div>
+<!-- Growth (Highlighted) -->
+<div class="glass-card p-stack-lg rounded-xl flex flex-col h-full border-primary/50 relative overflow-hidden ring-1 ring-primary/30 shadow-[0_0_40px_rgba(15,118,110,0.1)]">
+<div class="absolute top-0 right-0 bg-primary text-on-primary text-[10px] font-bold px-3 py-1 rounded-bl-lg uppercase tracking-tighter">Most Popular</div>
+<div class="mb-stack-md">
+<span class="text-label-caps font-label-caps text-primary uppercase tracking-widest">Growth</span>
+<h2 class="text-headline-lg font-headline-lg text-on-surface mt-2">Custom Quote</h2>
+</div>
+<ul class="flex-grow space-y-4 mb-stack-lg">
+<li class="flex items-center gap-3 text-body-sm font-body-sm">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                        Unlimited Engineering Hires
+                    </li>
+<li class="flex items-center gap-3 text-body-sm font-body-sm">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                        Express Shortlist
+                    </li>
+<li class="flex items-center gap-3 text-body-sm font-body-sm">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                        Cultural Fit Assessment
+                    </li>
+<li class="flex items-center gap-3 text-body-sm font-body-sm">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                        Standard Replacement Guarantee
+                    </li>
+</ul>
+<a class="w-full block text-center bg-primary-container text-on-primary-container py-3 rounded-lg text-label-caps font-label-caps hover:bg-primary/90 shadow-lg uppercase transition-all" href="https://tally.so/r/BzgYLQ" target="_blank">Request Quote</a>
+</div>
+<!-- Enterprise -->
+<div class="glass-card p-stack-lg rounded-xl flex flex-col h-full border-secondary/20">
+<div class="mb-stack-md">
+<span class="text-label-caps font-label-caps text-secondary uppercase tracking-widest">Enterprise</span>
+<h2 class="text-headline-lg font-headline-lg text-on-surface mt-2">Custom</h2>
+</div>
+<ul class="flex-grow space-y-4 mb-stack-lg">
+<li class="flex items-center gap-3 text-body-sm font-body-sm">
+<span class="material-symbols-outlined text-secondary text-lg" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+                        C-Suite &amp; Executive Headhunting
+                    </li>
+<li class="flex items-center gap-3 text-body-sm font-body-sm">
+<span class="material-symbols-outlined text-secondary text-lg" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+                        Dedicated Recruitment Specialist
+                    </li>
+<li class="flex items-center gap-3 text-body-sm font-body-sm">
+<span class="material-symbols-outlined text-secondary text-lg" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+                        Full Legal &amp; Compliance Suite
+                    </li>
+<li class="flex items-center gap-3 text-body-sm font-body-sm">
+<span class="material-symbols-outlined text-secondary text-lg" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+                        Annual Hiring Strategy
+                    </li>
+</ul>
+<a class="w-full block text-center bg-secondary text-on-secondary py-3 rounded-lg text-label-caps font-label-caps hover:brightness-110 shadow-lg uppercase transition-all" href="https://tally.so/r/BzgYLQ" target="_blank">Request Quote</a>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="max-w-4xl mx-auto px-container-padding-mobile md:px-container-padding-desktop mt-32">
+<div class="text-center mb-stack-lg">
+<h2 class="text-headline-lg font-headline-lg text-on-surface">Frequently Asked Questions</h2>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-2">Everything you need to know about our global talent pipeline.</p>
+</div>
+<div class="space-y-4">
+<!-- FAQ Item 1 -->
+<div class="faq-accordion-item glass-card rounded-xl p-stack-md cursor-pointer group" onclick="toggleFaq(this)">
+<div class="flex items-center justify-between">
+<h3 class="text-body-lg font-title-md text-on-surface group-hover:text-primary transition-colors">What is the screening process?</h3>
+<span class="material-symbols-outlined faq-icon text-on-surface-variant transition-transform duration-300" data-icon="expand_more">expand_more</span>
+</div>
+<div class="faq-accordion-content text-body-sm font-body-sm text-on-surface-variant">
+                        Our screening process is multi-layered: a technical proficiency check, a behavioral interview, and a cultural alignment assessment. We only pass along candidates who clear all three.
+                    </div>
+</div>
+<!-- FAQ Item 2 -->
+<div class="faq-accordion-item glass-card rounded-xl p-stack-md cursor-pointer group" onclick="toggleFaq(this)">
+<div class="flex items-center justify-between">
+<h3 class="text-body-lg font-title-md text-on-surface group-hover:text-primary transition-colors">How fast can I hire?</h3>
+<span class="material-symbols-outlined faq-icon text-on-surface-variant transition-transform duration-300" data-icon="expand_more">expand_more</span>
+</div>
+<div class="faq-accordion-content text-body-sm font-body-sm text-on-surface-variant">
+                        Timelines depend on the role and how specific the requirements are. Growth and Enterprise tiers get priority sourcing for urgent needs.
+                    </div>
+</div>
+<!-- FAQ Item 3 -->
+<div class="faq-accordion-item glass-card rounded-xl p-stack-md cursor-pointer group" onclick="toggleFaq(this)">
+<div class="flex items-center justify-between">
+<h3 class="text-body-lg font-title-md text-on-surface group-hover:text-primary transition-colors">Do you handle international compliance?</h3>
+<span class="material-symbols-outlined faq-icon text-on-surface-variant transition-transform duration-300" data-icon="expand_more">expand_more</span>
+</div>
+<div class="faq-accordion-content text-body-sm font-body-sm text-on-surface-variant">
+                        For Enterprise clients, we help navigate international employment compliance, including local tax laws, labor regulations, and payroll considerations — reach out to discuss your specific countries of hire.
+                    </div>
+</div>
+<!-- FAQ Item 4 -->
+<div class="faq-accordion-item glass-card rounded-xl p-stack-md cursor-pointer group" onclick="toggleFaq(this)">
+<div class="flex items-center justify-between">
+<h3 class="text-body-lg font-title-md text-on-surface group-hover:text-primary transition-colors">Is there a replacement guarantee?</h3>
+<span class="material-symbols-outlined faq-icon text-on-surface-variant transition-transform duration-300" data-icon="expand_more">expand_more</span>
+</div>
+<div class="faq-accordion-content text-body-sm font-body-sm text-on-surface-variant">
+                        We stand by our placements. Growth and Enterprise plans include a 90-day replacement guarantee — if a hire doesn't work out within the first three months, we find a replacement at no additional cost.
+                    </div>
+</div>
+</div>
+</section>
+<!-- Visual Anchor / Decorative Image -->
+<section class="max-w-7xl mx-auto px-container-padding-mobile md:px-container-padding-desktop mt-32">
+<div class="relative h-[400px] rounded-2xl overflow-hidden glass-card">
+<div class="absolute inset-0 bg-gradient-to-r from-background via-transparent to-transparent z-10"></div>
+<div class="absolute inset-0 z-20 flex flex-col justify-center p-stack-lg max-w-xl">
+<h2 class="text-headline-lg font-headline-lg text-on-surface mb-stack-sm">Ready to build your elite team?</h2>
+<p class="text-body-lg font-body-lg text-on-surface-variant mb-stack-md">Tell us what you need and we'll put together a shortlist — no obligation, no pressure.</p>
+<div class="flex gap-4">
+<a class="inline-block bg-primary text-on-primary px-8 py-3 rounded-lg font-label-caps uppercase hover:brightness-110 transition-all" href="https://tally.so/r/BzgYLQ" target="_blank">Request Talent</a>
+</div>
+</div>
+<div class="absolute inset-0 bg-cover bg-center opacity-40" data-alt="A sophisticated wide shot of a futuristic dark-themed corporate lobby with glass walls reflecting a blue and teal digital grid. The lighting is low and cinematic with high-contrast shadows and glowing teal highlights on the floor. Minimalist high-tier authority aesthetics suitable for a global recruitment agency targeting Silicon Valley executives." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBfs5Su_8HqUbBg3iQBUQ7Tllz4m56pqc1DDrVmqalXAMoWCNFBhPyir3RNU__Jk5d0Fu_D0O6Bg7ZMZdZru1dVQPbj63X7eyl-LM1RxqmiTSrHOXvKs1UjFYZ-NPZVV5F_VYB02LY9X_9iSFGyLK0702ERhEDqk8HO72Pld4N9P5P4WMmJzELA9a-8X8a9nIh59o--X0wzQPOf_SyeglLvo7wtpCYzXSbXVHaHdyqkNvNkbIoSQHjrpQ')"></div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-lowest border-t border-outline-variant/10">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-container-padding-mobile md:px-container-padding-desktop py-stack-lg max-w-7xl mx-auto">
+<div class="col-span-1 md:col-span-1">
+<div class="text-title-md font-title-md font-bold text-on-surface mb-stack-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="bridge">badge</span>
+                    TalentBridge
+                </div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Connecting the world's most ambitious companies with elite global talent.</p>
+</div>
+<div class="flex flex-col gap-2">
+<h4 class="text-label-caps font-label-caps text-secondary mb-2">EXPLORE</h4>
+<a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="index.html">Home</a>
+<a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="for-employers.html">For Employers</a>
+<a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="for-candidates.html">For Candidates</a>
+</div>
+<div class="flex flex-col gap-2">
+<h4 class="text-label-caps font-label-caps text-secondary mb-2">LEGAL</h4>
+<a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="privacy.html">Privacy Policy</a>
+<a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="terms.html">Terms of Service</a>
+</div>
+<div class="flex flex-col gap-2">
+<h4 class="text-label-caps font-label-caps text-secondary mb-2">CONTACT</h4>
+<a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="mailto:r3motely@yandex.com">r3motely@yandex.com</a>
+<a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="tel:+18583336479">+1 858-333-6479</a>
+</div>
+</div>
+<div class="px-container-padding-mobile md:px-container-padding-desktop py-4 border-t border-outline-variant/5 text-center text-body-sm font-body-sm text-on-surface-variant/50 max-w-7xl mx-auto w-full">
+            © 2026 TalentBridge Global. All rights reserved.
+        </div>
+</footer>
+<script>
+        // Mobile menu toggle
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (menuBtn && mobileMenu) {
+            menuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+                mobileMenu.classList.toggle('flex');
+            });
+        }
+
+        function toggleFaq(element) {
+            const items = document.querySelectorAll('.faq-accordion-item');
+            items.forEach(item => {
+                if (item !== element) {
+                    item.classList.remove('active');
+                }
+            });
+            element.classList.toggle('active');
+        }
+
+        // Header scroll effect
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 20) {
+                header.classList.add('shadow-lg', 'bg-surface/95');
+            } else {
+                header.classList.remove('shadow-lg', 'bg-surface/95');
+            }
+        });
+    </script>
+</body></html>

@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TalentBridge Global | Executive Search &amp; Remote Staffing</title>
+<meta content="TalentBridge Global connects vetted remote talent with employers worldwide. Hand-screened candidates, direct recruiter access, and a replacement guarantee." name="description"/>
+<link href="favicon.svg" rel="icon" type="image/svg+xml"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&amp;family=Manrope:wght@300;400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-tint": "#80d5cb",
+                      "on-primary-container": "#a3faef",
+                      "secondary": "#e9c349",
+                      "surface-bright": "#323949",
+                      "on-background": "#dce2f6",
+                      "inverse-on-surface": "#2a3040",
+                      "surface-container-highest": "#2e3544",
+                      "outline-variant": "#3e4947",
+                      "primary-container": "#0f766e",
+                      "tertiary-fixed": "#ffdbce",
+                      "tertiary-container": "#9c573a",
+                      "primary": "#80d5cb",
+                      "on-secondary-fixed": "#241a00",
+                      "surface-container-high": "#232a39",
+                      "secondary-fixed": "#ffe088",
+                      "background": "#0c1321",
+                      "on-tertiary-container": "#ffe5db",
+                      "tertiary-fixed-dim": "#ffb598",
+                      "inverse-primary": "#006a63",
+                      "primary-fixed-dim": "#80d5cb",
+                      "on-surface": "#dce2f6",
+                      "on-secondary": "#3c2f00",
+                      "inverse-surface": "#dce2f6",
+                      "outline": "#889391",
+                      "tertiary": "#ffb598",
+                      "on-tertiary-fixed": "#370e00",
+                      "surface-variant": "#2e3544",
+                      "error": "#ffb4ab",
+                      "surface-dim": "#0c1321",
+                      "on-primary-fixed-variant": "#00504a",
+                      "surface": "#0c1321",
+                      "on-surface-variant": "#bdc9c6",
+                      "on-error-container": "#ffdad6",
+                      "surface-container-low": "#151b2a",
+                      "on-error": "#690005",
+                      "surface-container": "#19202e",
+                      "primary-fixed": "#9cf2e8",
+                      "on-primary-fixed": "#00201d",
+                      "on-secondary-container": "#342800",
+                      "surface-container-lowest": "#070e1c",
+                      "on-tertiary": "#552007",
+                      "on-primary": "#003733",
+                      "error-container": "#93000a",
+                      "secondary-fixed-dim": "#e9c349",
+                      "on-tertiary-fixed-variant": "#72361b",
+                      "secondary-container": "#af8d11",
+                      "on-secondary-fixed-variant": "#574500"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "margin-desktop": "64px",
+                      "stack-md": "24px",
+                      "stack-lg": "48px",
+                      "gutter": "32px",
+                      "container-max": "1440px",
+                      "margin-mobile": "24px",
+                      "stack-sm": "12px",
+                      "base": "8px",
+                      "section-gap": "120px"
+              },
+              "fontFamily": {
+                      "headline-md": ["Playfair Display"],
+                      "headline-lg": ["Playfair Display"],
+                      "body-md": ["Manrope"],
+                      "display-lg": ["Playfair Display"],
+                      "body-lg": ["Manrope"],
+                      "display-xl": ["Playfair Display"],
+                      "label-sm": ["JetBrains Mono"],
+                      "label-md": ["JetBrains Mono"]
+              },
+              "fontSize": {
+                      "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "500"}],
+                      "headline-lg": ["40px", {"lineHeight": "48px", "fontWeight": "500"}],
+                      "body-md": ["16px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "display-lg": ["56px", {"lineHeight": "68px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "32px", "fontWeight": "400"}],
+                      "display-xl": ["72px", {"lineHeight": "84px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "500"}],
+                      "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "500"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(25, 32, 46, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .gold-border-gradient {
+            border: 1px solid transparent;
+            background: linear-gradient(to right, #0c1321, #0c1321) padding-box,
+                        linear-gradient(to right, #e9c349, #af8d11) border-box;
+        }
+        .text-glow-gold {
+            text-shadow: 0 0 15px rgba(233, 195, 73, 0.3);
+        }
+        .transition-lux {
+            transition: all 0.4s cubic-bezier(0.2, 1, 0.3, 1);
+        }
+        body {
+            background-color: #0c1321;
+            color: #dce2f6;
+            overflow-x: hidden;
+        }
+    </style>
+</head>
+<body class="font-body-md">
+<!-- Global Liquid Background -->
+<div class="fixed inset-0 -z-10 opacity-30">
+
+</div>
+<!-- Navigation Shell -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant/20">
+<div class="max-w-container-max mx-auto px-margin-desktop flex justify-between items-center h-20">
+<div class="font-display-lg text-headline-md font-bold text-on-surface">
+                TalentBridge Global
+            </div>
+<div class="hidden md:flex items-center space-x-10">
+<a class="text-secondary border-b-2 border-secondary pb-1 font-body-md text-body-md" href="index.html">Home</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors font-body-md text-body-md" href="for-employers.html">For Employers</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors font-body-md text-body-md" href="for-candidates.html">For Candidates</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors font-body-md text-body-md" href="pricing.html">Pricing</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors font-body-md text-body-md" href="about.html">About Us</a>
+</div>
+<div class="flex items-center gap-6">
+<a class="hidden sm:block text-on-surface-variant hover:text-secondary transition-lux font-label-md text-label-md uppercase tracking-widest" href="for-candidates.html">Apply as Talent</a>
+<a class="bg-secondary text-on-secondary px-8 py-3 font-label-md text-label-md font-bold uppercase tracking-widest hover:brightness-110 active:scale-95 transition-lux" href="for-employers.html">
+                    Find Talent
+                </a>
+<button aria-label="Open menu" class="md:hidden text-on-surface" id="mobile-menu-btn">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+<div class="hidden flex-col bg-surface border-t border-outline-variant/20 px-margin-mobile py-6 gap-4" id="mobile-menu">
+<a class="font-body-md text-body-md text-secondary" href="index.html">Home</a>
+<a class="font-body-md text-body-md text-on-surface-variant" href="for-employers.html">For Employers</a>
+<a class="font-body-md text-body-md text-on-surface-variant" href="for-candidates.html">For Candidates</a>
+<a class="font-body-md text-body-md text-on-surface-variant" href="pricing.html">Pricing</a>
+<a class="font-body-md text-body-md text-on-surface-variant" href="about.html">About Us</a>
+</div>
+</nav>
+<main class="relative">
+<!-- Hero Section -->
+<section class="relative pt-48 pb-stack-lg overflow-hidden">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="max-w-3xl">
+<span class="font-label-md text-label-md text-secondary uppercase tracking-[0.3em] mb-4 block">Unlocking Elite Potential</span>
+<h1 class="font-display-xl text-display-xl text-on-surface mb-8">
+                        Connecting Vetted Remote Talent with Global Staffing Partners.
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-12 leading-relaxed">
+                        Precision-matched human capital for the world's most ambitious organizations. We navigate the complexities of global acquisition to deliver excellence.
+                    </p>
+<div class="flex gap-gutter">
+<a class="bg-secondary text-on-secondary px-10 py-4 font-label-md text-label-md font-bold uppercase tracking-widest hover:brightness-110 transition-lux" href="for-employers.html">
+                            Explore Solutions
+                        </a>
+<a class="border border-primary text-primary px-10 py-4 font-label-md text-label-md font-bold uppercase tracking-widest hover:bg-primary/10 transition-lux" href="about.html">
+                            About Us
+                        </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Glassmorphism Value Bar -->
+<section class="relative z-10 px-margin-desktop mb-section-gap">
+<div class="max-w-container-max mx-auto">
+<div class="glass-panel grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-outline-variant/30 py-12 px-6">
+<div class="text-center px-4 py-4 md:py-0">
+<div class="font-headline-md text-headline-md text-secondary mb-2">Hand-Vetted</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant uppercase">Every candidate screened &amp; interviewed</div>
+</div>
+<div class="text-center px-4 py-4 md:py-0">
+<div class="font-headline-md text-headline-md text-secondary mb-2">Direct Access</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant uppercase">No resume black holes, real replies</div>
+</div>
+<div class="text-center px-4 py-4 md:py-0">
+<div class="font-headline-md text-headline-md text-secondary mb-2">Replacement Guarantee</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant uppercase">If it's not a fit, we find another</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Domain Expertise Bento Grid -->
+<section class="mb-section-gap px-margin-desktop">
+<div class="max-w-container-max mx-auto">
+<div class="flex justify-between items-end mb-16">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">Domain Expertise</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl">Deep specialization across critical industries, ensuring your staffing needs are met with nuanced understanding.</p>
+</div>
+<a class="text-secondary font-label-md text-label-md uppercase tracking-wider flex items-center gap-2 hover:translate-x-2 transition-lux" href="for-employers.html">
+                        Talk to Us <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter md:h-[600px]">
+<!-- Fintech Card -->
+<div class="md:col-span-8 group relative overflow-hidden glass-panel gold-border-gradient p-10 flex flex-col justify-end min-h-[280px]">
+<div class="absolute inset-0 opacity-40 group-hover:scale-110 transition-transform duration-700">
+<div class="w-full h-full bg-cover bg-center" data-alt="A futuristic trading floor concept with sleek dark aesthetics, gold data visualizations floating in mid-air, and a deep blue ambient lighting setting the scene for premium finance staffing services." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBr1SKbR0YBjqPoPLHszU_pHCK4v7XHQHjtInPFjVE7bC7GY_EGmmdHtIPyDaaebu1MUQ2qCbxGh6CoJNC3IH-_ahWs5gi854UeHJi75WVBJN_xiu3CDEHMXdSqgXo6sUBR0iL6O7HppK-uWwDAYGIxCuIDezCojbt2VnYr4_wk7YFVKpkSeLngw6rOpoYOEVHbTbbVFMAvQatjPLmNc-ypN6rHSbpHIfeAdYBlYjHL1gMknHUBRbIM5w')"></div>
+</div>
+<div class="relative z-10">
+<span class="font-label-sm text-label-sm bg-secondary/20 text-secondary px-3 py-1 mb-4 inline-block">FINANCE &amp; TECH</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Quantitative Solutions</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">Bridging the gap between legacy banking and disruptive fintech with high-tier engineering talent.</p>
+</div>
+</div>
+<!-- Cybersecurity Card -->
+<div class="md:col-span-4 glass-panel border border-outline-variant/30 p-10 flex flex-col justify-center text-center hover:border-secondary transition-lux group min-h-[220px]">
+<div class="mb-8 flex justify-center">
+<div class="w-16 h-16 rounded-full bg-surface-container-highest flex items-center justify-center text-secondary group-hover:scale-110 transition-lux">
+<span class="material-symbols-outlined text-4xl" data-icon="shield">shield</span>
+</div>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-4">Cyber Defense</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Top-secret cleared specialists for infrastructure security and threat intelligence.</p>
+</div>
+<!-- Life Sciences Card -->
+<div class="md:col-span-4 glass-panel border border-outline-variant/30 p-10 flex flex-col justify-center text-center hover:border-secondary transition-lux group min-h-[220px]">
+<div class="mb-8 flex justify-center">
+<div class="w-16 h-16 rounded-full bg-surface-container-highest flex items-center justify-center text-secondary group-hover:scale-110 transition-lux">
+<span class="material-symbols-outlined text-4xl" data-icon="biotech">biotech</span>
+</div>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-4">Life Sciences</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Vetted researchers and clinical trial operators for global pharmaceutical leaders.</p>
+</div>
+<!-- Executive Leadership Card -->
+<div class="md:col-span-8 group relative overflow-hidden glass-panel p-10 flex flex-col justify-end min-h-[280px]">
+<div class="absolute inset-0 opacity-30 group-hover:scale-110 transition-transform duration-700">
+<div class="w-full h-full bg-cover bg-center" data-alt="A high-end board room in a skyscraper overlooking a global metropolis at night, with dark wooden accents and warm golden lighting illuminating a mahogany table, symbolizing elite executive leadership." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC_ZmouWqf79rJjjvxL2M1yVyaItlv_KxfdwfGjx2ymqpl3iQKcSnpdtuYAF4FjoEIi6xLVV_rjxn354JagUgipxKwrnGz2qqpqvoI4w-2Dr6CndFHpiG8MlnD8EObYIttbx5N1BhkcoDfjq8n41_ZtRvOPCq20wzRqrRxB5rTljts95Vn73H-S21a7h4JgPgfvnGIruSgvWvPwpUgG_olNAJ9KW71LF-7P3yTFfAXowDavETh5VPZgqQ')"></div>
+</div>
+<div class="relative z-10">
+<span class="font-label-sm text-label-sm bg-secondary/20 text-secondary px-3 py-1 mb-4 inline-block">C-SUITE &amp; BOARD</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Executive Search</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">Discreet, high-impact leadership placement for Tier 1 multinationals and PE firms.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- The Bridge Process Section -->
+<section class="bg-surface-container-lowest py-section-gap px-margin-desktop relative overflow-hidden">
+<div class="absolute right-0 top-0 w-1/2 h-full opacity-10 pointer-events-none">
+
+</div>
+<div class="max-w-container-max mx-auto relative z-10">
+<div class="text-center mb-24">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-6">The Bridge Process</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">A meticulous, four-stage protocol designed to eliminate risk and maximize talent ROI.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter">
+<!-- Step 1 -->
+<div class="relative group">
+<div class="mb-10 flex items-center">
+<div class="font-display-lg text-display-lg text-secondary/10 group-hover:text-secondary/40 transition-lux leading-none">01</div>
+<div class="h-px bg-outline-variant/30 flex-grow ml-4"></div>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-4">Strategic Mapping</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">We align with your corporate culture and specific project KPIs to create a rigorous ideal candidate profile.</p>
+<div class="mt-8 w-12 h-1 bg-secondary scale-x-0 group-hover:scale-x-100 transition-lux origin-left"></div>
+</div>
+<!-- Step 2 -->
+<div class="relative group">
+<div class="mb-10 flex items-center">
+<div class="font-display-lg text-display-lg text-secondary/10 group-hover:text-secondary/40 transition-lux leading-none">02</div>
+<div class="h-px bg-outline-variant/30 flex-grow ml-4"></div>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-4">Global Sourcing</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Our AI-driven engine and vast proprietary network identify the top 1% of passive and active global talent.</p>
+<div class="mt-8 w-12 h-1 bg-secondary scale-x-0 group-hover:scale-x-100 transition-lux origin-left"></div>
+</div>
+<!-- Step 3 -->
+<div class="relative group">
+<div class="mb-10 flex items-center">
+<div class="font-display-lg text-display-lg text-secondary/10 group-hover:text-secondary/40 transition-lux leading-none">03</div>
+<div class="h-px bg-outline-variant/30 flex-grow ml-4"></div>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-4">Rigorous Vetting</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Technical testing, psychological profiling, and compliance screening ensure every candidate is ready for launch.</p>
+<div class="mt-8 w-12 h-1 bg-secondary scale-x-0 group-hover:scale-x-100 transition-lux origin-left"></div>
+</div>
+<!-- Step 4 -->
+<div class="relative group">
+<div class="mb-10 flex items-center">
+<div class="font-display-lg text-display-lg text-secondary/10 group-hover:text-secondary/40 transition-lux leading-none">04</div>
+<div class="h-px bg-outline-variant/30 flex-grow ml-4"></div>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-4">Seamless Integration</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Onboarding support and persistent monitoring for 90 days to guarantee high-performance assimilation.</p>
+<div class="mt-8 w-12 h-1 bg-secondary scale-x-0 group-hover:scale-x-100 transition-lux origin-left"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- What to Expect Section -->
+<section class="py-section-gap px-margin-desktop">
+<div class="max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row items-center gap-20">
+<div class="w-full md:w-1/3">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-8">Built for Real Partnerships</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-12">TalentBridge Global is a growing agency — every candidate we present has been personally vetted, and every client works directly with our team, not a call center.</p>
+<a class="inline-flex items-center gap-2 text-secondary font-label-md text-label-md uppercase tracking-wider hover:translate-x-2 transition-lux" href="for-employers.html">Start a Search <span class="material-symbols-outlined">arrow_forward</span></a>
+</div>
+<div class="w-full md:w-2/3 grid grid-cols-1 sm:grid-cols-2 gap-6">
+<div class="glass-panel p-8">
+<span class="material-symbols-outlined text-secondary text-3xl mb-4">fact_check</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Real vetting</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Skills checks, reference reviews, and a live conversation before anyone is shortlisted to you.</p>
+</div>
+<div class="glass-panel p-8">
+<span class="material-symbols-outlined text-secondary text-3xl mb-4">forum</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">A person, not a portal</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">You'll talk to the same recruiter throughout, from first brief to signed offer.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="pb-section-gap px-margin-desktop">
+<div class="max-w-container-max mx-auto text-center glass-panel gold-border-gradient py-24 px-12 relative overflow-hidden">
+<div class="absolute -bottom-24 -left-24 w-96 h-96 bg-primary/10 rounded-full blur-[100px]"></div>
+<div class="absolute -top-24 -right-24 w-96 h-96 bg-secondary/10 rounded-full blur-[100px]"></div>
+<h2 class="font-display-lg text-display-lg text-on-surface mb-8 relative z-10">Scale Your Vision with Elite Talent.</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl mx-auto mb-12 relative z-10">Join the world's leading firms in securing the human capital that drives exponential growth.</p>
+<div class="flex flex-col sm:flex-row justify-center gap-gutter relative z-10">
+<a class="bg-secondary text-on-secondary px-12 py-5 font-label-md text-label-md font-bold uppercase tracking-widest hover:brightness-110 transition-lux text-center" href="for-employers.html">
+                        Start Search
+                    </a>
+<a class="border border-outline text-on-surface px-12 py-5 font-label-md text-label-md font-bold uppercase tracking-widest hover:bg-surface-container-high transition-lux text-center" href="for-candidates.html">
+                        Apply as Talent
+                    </a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Shell -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-lowest border-t border-outline-variant/30 w-full pt-stack-lg pb-stack-md">
+<div class="max-w-container-max mx-auto px-margin-desktop grid grid-cols-1 md:grid-cols-4 gap-gutter">
+<div class="col-span-1 md:col-span-1">
+<div class="font-display-lg text-headline-md font-bold text-secondary dark:text-secondary mb-6">
+                    TalentBridge Global
+                </div>
+<p class="text-on-surface-variant text-body-md font-body-md max-w-xs mb-8">
+                    Connecting vetted remote talent with global staffing partners.
+                </p>
+<div class="flex flex-col gap-2 text-body-md font-body-md text-on-surface-variant">
+<a class="hover:text-secondary transition-lux flex items-center gap-2" href="mailto:r3motely@yandex.com"><span class="material-symbols-outlined text-secondary text-lg">mail</span>r3motely@yandex.com</a>
+<a class="hover:text-secondary transition-lux flex items-center gap-2" href="tel:+18583336479"><span class="material-symbols-outlined text-secondary text-lg">call</span>+1 858-333-6479</a>
+</div>
+</div>
+<div class="col-span-1">
+<h4 class="font-headline-md text-headline-md text-on-surface mb-6">Company</h4>
+<ul class="space-y-4">
+<li><a class="text-on-surface-variant hover:text-secondary hover:translate-x-1 transition-transform inline-block font-body-md text-body-md" href="about.html">About Us</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary hover:translate-x-1 transition-transform inline-block font-body-md text-body-md" href="for-employers.html">For Employers</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary hover:translate-x-1 transition-transform inline-block font-body-md text-body-md" href="pricing.html">Pricing</a></li>
+</ul>
+</div>
+<div class="col-span-1">
+<h4 class="font-headline-md text-headline-md text-on-surface mb-6">Resources</h4>
+<ul class="space-y-4">
+<li><a class="text-on-surface-variant hover:text-secondary hover:translate-x-1 transition-transform inline-block font-body-md text-body-md" href="for-candidates.html">For Candidates</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary hover:translate-x-1 transition-transform inline-block font-body-md text-body-md" href="https://tally.so/r/QKXqoA" target="_blank">Apply Now</a></li>
+</ul>
+</div>
+<div class="col-span-1">
+<h4 class="font-headline-md text-headline-md text-on-surface mb-6">Get in Touch</h4>
+<p class="text-on-surface-variant text-body-md mb-6">Ready to talk? Reach out directly and we'll respond personally.</p>
+<a class="inline-flex items-center gap-2 text-secondary font-label-md text-label-md uppercase tracking-wider" href="mailto:r3motely@yandex.com">Email Us <span class="material-symbols-outlined">arrow_forward</span></a>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-margin-desktop mt-20 pt-8 border-t border-outline-variant/10 text-center">
+<p class="text-on-surface-variant font-label-sm text-label-sm">© 2026 TalentBridge Global. Excellence in Executive Search.</p>
+</div>
+</footer>
+<script>
+        // Mobile menu toggle
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (menuBtn && mobileMenu) {
+            menuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+                mobileMenu.classList.toggle('flex');
+            });
+        }
+
+        // Sticky Navbar Reveal Logic
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.pageYOffset > 100) {
+                nav.classList.add('shadow-xl');
+            } else {
+                nav.classList.remove('shadow-xl');
+            }
+        });
+    </script>
+</body></html>
